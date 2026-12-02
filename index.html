@@ -319,6 +319,7 @@ a:hover{color:#2f7fd6}
                 <div style="background:#f6f6f8;border-radius:12px;padding:18px;"><div style="font-size:11px;letter-spacing:.14em;font-weight:600;color:#8a8a92;margin-bottom:8px;">THE APPROACH</div><div style="font-size:14px;line-height:1.55;color:#2a2a30;">{{ proof.approach }}</div></div>
                 <div style="background:#fbf3d6;border-radius:12px;padding:18px;"><div style="font-size:11px;letter-spacing:.14em;font-weight:600;color:#9a7a14;margin-bottom:8px;">THE RESULT</div><div style="font-size:14px;line-height:1.55;color:#2a2a30;">{{ proof.result }}</div></div>
               </div>
+              <a href="{{ proof.href }}" style="display:inline-block;margin-top:18px;font-weight:600;font-size:13px;">Read the full case study →</a>
               </sc-if>
               <div style="display:flex;justify-content:flex-end;margin-top:22px;">
                 <button onClick="{{ next }}" style="all:unset;cursor:pointer;font-weight:600;font-size:13px;padding:9px 16px;border-radius:999px;background:#4a9ff0;color:#fff;" style-hover="background:#3a8ee0;">Next →</button>
@@ -469,8 +470,8 @@ class Component extends DCLogic {
 
     const { folder, proof } = this.state;
     const f = FOLDERS.find(x => x.id === folder);
-    const items = f ? f.items.map(k => ({ ...P[k], img: P[k].img ? IMG + P[k].img : '', slotId: 'proof-' + k, slotPh: '＋ Add ' + P[k].ph, open: () => this.setState({ proof: k }) })) : [];
-    const pr = proof ? { ...P[proof], isBlog: !!P[proof].isBlog, isCase: !P[proof].isBlog, img: P[proof].img ? IMG + P[proof].img : '', slotId: 'proof-' + proof, slotPh: '＋ Add ' + P[proof].ph } : {};
+    const items = f ? f.items.map(k => ({ ...P[k], img: P[k].img ? IMG + P[k].img : '', href: 'work/' + k + '.html', slotId: 'proof-' + k, slotPh: '＋ Add ' + P[k].ph, open: () => this.setState({ proof: k }) })) : [];
+    const pr = proof ? { ...P[proof], isBlog: !!P[proof].isBlog, isCase: !P[proof].isBlog, img: P[proof].img ? IMG + P[proof].img : '', href: 'work/' + proof + '.html', slotId: 'proof-' + proof, slotPh: '＋ Add ' + P[proof].ph } : {};
 
     return {
       showWidgets: this.props.showWidgets ?? true,
