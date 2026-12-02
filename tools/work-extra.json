@@ -1,1 +1,52 @@
-{}
+{
+"gwd": {
+ "context": "Restaurant loyalty in India had collapsed into discounting: offer a deal, get a visit, repeat. Reelo's whole product is about the opposite, so the market needed a different argument before it needed a different tool.",
+ "problemMore": "Discounting your most loyal customers trains them to wait for the offer. The brand gets a visit today and loses margin and loyalty tomorrow.",
+ "approachMore": "The narrative was started by me and run for the entire year, so every piece of content, event and sales conversation pushed the same idea. It was later distilled into a positioning statement for Reelo.",
+ "numbers": ["Ran as a full-year campaign", "Became the basis of Reelo's positioning statement", "Strong remarks from the industry"],
+ "different": "Positioning has since moved on from the original statement. The narrative did its job of opening the conversation, and the wording evolved with the market."
+},
+"membership": {
+ "context": "Memberships is an add-on to Reelo's core loyalty product. It needed restaurants to understand and start a paid, recurring model, not just points.",
+ "approachMore": "PR, a music video, a run of education content on how memberships work, and AI-built campaigns that explained the product in plain terms.",
+ "shipped": ["PR push around the launch", "A music video built for the launch", "Education content for operators", "AI-powered explainer campaigns", "Paid channels"],
+ "numbers": ["300+ restaurants now on the Memberships programme", "Gave sales a new conversation around recurring revenue"]
+},
+"abm": {
+ "context": "Enterprise restaurant groups buy differently from SMBs. A few hundred decision makers sit behind most of the revenue in a city.",
+ "problemMore": "Volume tactics that work for SMB leads do nothing for them. They respond to peers, rooms and relevance.",
+ "approachMore": "A named list of the top 300 to 400 players in each target city, with city mixers as the centrepiece and personalised outreach around them.",
+ "channels": ["City mixers in key cities", "Personalised outreach to the named account list", "Operator-focused content"],
+ "numbers": ["About 100 enterprise SQLs a year", "300 to 400 target accounts per city", "Aahar, powered by branding and ABM activations, delivered 1,500 SQLs from a single event"]
+},
+"videos": {
+ "context": "Restaurant owners are running a floor all day. They do not sit through feature walkthroughs.",
+ "approachMore": "Short scenario videos that start from a situation an operator recognises and show what Reelo does about it. AI was used to produce them fast and keep them specific.",
+ "numbers": ["Among the campaigns that influenced the most deals", "Used by sales in conversations, not just posted"]
+},
+"workshops": {
+ "context": "Loyalty is easy to misunderstand and easy to reduce to discounts. A room of operators is a good place to fix that.",
+ "approachMore": "In-person workshops on why loyalty matters and how to run it properly. Teaching first, product second.",
+ "numbers": ["2 workshops run so far", "Good feedback from the industry"]
+},
+"lumbai": {
+ "context": "Lumbai Lab is Reelo's newest launch, and the GTM is being planned and run now.",
+ "approachMore": "Same discipline as the Memberships launch: decide where the product sits in the market first, then sequence channels and messaging around it."
+},
+"seo": {
+ "context": "At Kylas, SEO started from zero. The same playbook was later repeated at Reelo.",
+ "numbers": ["Kylas domain authority 0 to 41, 500 keywords in the top 10", "Reelo domain authority 0 to 43", "Reelo ranks in the top 3 AI answers for 100+ prompts, with 44% share of voice on brand keywords"]
+},
+"ads": {
+ "numbers": ["CAC cut by 50%", "Lead qualification improved by 65%", "Funnel conversion from qualified lead to demo scheduled and to demo completed both up 50% with pre-sales"]
+},
+"awards": {
+ "numbers": ["#5 Highest Rated CRM on G2", "#2 Easiest to Use on G2", "#1 CRM Leader on GetApp"]
+},
+"partners": {
+ "numbers": ["Visa, Tata Business Hub, Jio, MyOperator, Netcore Cloud, WATI, Interakt", "Press coverage in YourStory and Economic Times"]
+},
+"content": {
+ "numbers": ["Kylas LinkedIn reached 10K followers organically in two years", "5% engagement rate"]
+}
+}
